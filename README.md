@@ -22,5 +22,7 @@ An original Android recreation inspired by the visual presentation and core part
 Role combinations and scoring for player counts above three, round scoring, and any special rules must be supplied or approved by the project owner before implementation. Do not infer or silently adopt another game's point table.
 
 ## Development status
-- Initial project scope and visual direction recorded.
-- Android implementation and debug APK are not yet available.
+- Initial Android project scaffold committed to main.
+- First UI prototype includes player-count selection (3–8), Create Room, Join Room, and a visual lobby preview.
+- Online room networking, secret-role gameplay, final character artwork/animation, and scoring are not implemented yet.
+- A single Android CI workflow is configured to build and upload the debug APK.
